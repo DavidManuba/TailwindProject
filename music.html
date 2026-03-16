@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Music Gallery - Light Mode</title>
+    <style>
+        /* Smooth hover overlay */
+        .music-card .overlay {
+            opacity: 0;
+            transition: all 0.3s ease-in-out;
+        }
+        .music-card:hover .overlay {
+            opacity: 1;
+        }
+        /* Subtle zoom effect on image */
+        .music-card img {
+            transition: transform 0.5s ease;
+        }
+        .music-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-white min-h-screen text-slate-900 font-sans">
+
+<nav class="bg-blue-900 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-xl font-bold">My Website</h1>
+        <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-gray-300">About</a></li>
+        <li><a href="music.html" class="hover:text-gray-300">Music</a></li>
+        <li><a href="hobbies.html" class="hover:text-gray-300">Hobbies</a></li>
+        <li><a href="dreams.html" class="hover:text-gray-300">Dreams</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <main class="max-w-6xl mx-auto mt-16 px-6">
+        <h1 class="text-6xl font-extrabold mb-12 text-slate-800 tracking-tight">Made by DM</h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-20">
+            
+            <div class="music-card group bg-white p-5 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.15)] transition-shadow duration-300 cursor-pointer border border-slate-100">
+                <div class="relative aspect-square overflow-hidden rounded-xl mb-5">
+                    <img src="image/music1.jpg" alt="Epoch" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4 backdrop-blur-[2px]">
+                        <p class="text-white text-xl font-bold">Artist: Paramore</p>
+                        <a href="https://open.spotify.com/track/0w5Bdu51Ka25Pf3hojsKHh?si=f4480cab60ba462c" class="mt-4 flex items-center space-x-2 bg-[#1DB954] hover:bg-[#1ed760] text-white px-5 py-2 rounded-full font-bold text-sm transition transform hover:scale-105">
+                            <span>Listen on Spotify</span>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold text-slate-800">Hard Times</h3>
+                <p class="text-slate-500 font-medium">Paramore</p>
+            </div>
+
+            <div class="music-card group bg-white p-5 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.15)] transition-shadow duration-300 cursor-pointer border border-slate-100">
+                <div class="relative aspect-square overflow-hidden rounded-xl mb-5">
+                    <img src="image/music2.jpg" alt="Awake" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4 backdrop-blur-[2px]">
+                        <p class="text-white text-xl font-bold">Artist: Twenty one pilots</p>
+                        <a href="https://open.spotify.com/track/2Z8WuEywRWYTKe1NybPQEW?si=5e1fc58c48b940c1" class="mt-4 flex items-center space-x-2 bg-[#1DB954] hover:bg-[#1ed760] text-white px-5 py-2 rounded-full font-bold text-sm transition transform hover:scale-105">
+                            <span>Listen on Spotify</span>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold text-slate-800">Ride</h3>
+                <p class="text-slate-500 font-medium">Twenty one pilots</p>
+            </div>
+
+            <div class="music-card group bg-white p-5 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.15)] transition-shadow duration-300 cursor-pointer border border-slate-100">
+                <div class="relative aspect-square overflow-hidden rounded-xl mb-5">
+                    <img src="image/music3.jpg" alt="Dive" class="w-full h-full object-cover">
+                    <div class="overlay absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-center p-4 backdrop-blur-[2px]">
+                        <p class="text-white text-xl font-bold">Artist: The Warning</p>
+                        <a href="https://open.spotify.com/track/0PYv39k6J2A85gCidgpn5u?si=cf1e5ca0deac4451" class="mt-4 flex items-center space-x-2 bg-[#1DB954] hover:bg-[#1ed760] text-white px-5 py-2 rounded-full font-bold text-sm transition transform hover:scale-105">
+                            <span>Listen on Spotify</span>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold text-slate-800">Six Feet Deep</h3>
+                <p class="text-slate-500 font-medium">The Warning</p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
